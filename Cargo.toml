@@ -1,0 +1,11 @@
+[package]
+name = "intact-state"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Save states for emulators that still load after the saved structs gain, lose or reorder fields"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/famio/intact-state"
+keywords = ["emulator", "savestate", "serialization"]
+categories = ["emulators", "encoding"]
+exclude = [".github"]
